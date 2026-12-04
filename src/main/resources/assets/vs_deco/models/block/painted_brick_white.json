@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "vs_deco:block/painted_brick_white",
+    "up": "vs_deco:block/painted_brick_white",
+    "north": "vs_deco:block/painted_brick_white",
+    "east": "vs_deco:block/painted_brick_white",
+    "south": "vs_deco:block/painted_brick_white",
+    "west": "vs_deco:block/painted_brick_white",
+    "particle": "vs_deco:block/painted_brick_white"
+  },
+  "render_type": "solid"
+}

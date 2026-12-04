@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "vs_deco:block/conversion_table" },
+    "facing=south": { "model": "vs_deco:block/conversion_table", "y": 180 },
+    "facing=west": { "model": "vs_deco:block/conversion_table", "y": 270 },
+    "facing=east": { "model": "vs_deco:block/conversion_table", "y": 90 }
+  }
+}

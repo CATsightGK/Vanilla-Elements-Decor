@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:paper" },
+    { "item": "minecraft:chiseled_bookshelf" }
+  ],
+  "result": { "item": "vs_deco:chiseled_bookshelf_blueprint" }
+}

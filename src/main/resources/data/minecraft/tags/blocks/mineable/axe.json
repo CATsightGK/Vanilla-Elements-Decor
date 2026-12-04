@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "vs_deco:style_wood_hand_rail",
+    "vs_deco:style_wood_block",
+    "vs_deco:spruce_beehive_planks",
+    "vs_deco:birch_beehive_planks",
+    "vs_deco:jungle_beehive_planks",
+    "vs_deco:acacia_beehive_planks",
+    "vs_deco:dark_oak_beehive_planks",
+    "vs_deco:mangrove_beehive_planks",
+    "vs_deco:cherry_beehive_planks",
+    "vs_deco:bamboo_beehive_planks",
+    "vs_deco:crimson_beehive_planks",
+    "vs_deco:warped_beehive_planks",
+    "vs_deco:chiseled_bookshelf_planks",
+    "vs_deco:spruce_chiseled_bookshelf_planks",
+    "vs_deco:birch_chiseled_bookshelf_planks",
+    "vs_deco:jungle_chiseled_bookshelf_planks",
+    "vs_deco:acacia_chiseled_bookshelf_planks",
+    "vs_deco:dark_oak_chiseled_bookshelf_planks",
+    "vs_deco:mangrove_chiseled_bookshelf_planks",
+    "vs_deco:cherry_chiseled_bookshelf_planks",
+    "vs_deco:bamboo_chiseled_bookshelf_planks",
+    "vs_deco:crimson_chiseled_bookshelf_planks",
+    "vs_deco:warped_chiseled_bookshelf_planks"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "minecraft:mangrove_planks"
+  },
+  "result": "vs_deco:mangrove_beehive_planks"
+}

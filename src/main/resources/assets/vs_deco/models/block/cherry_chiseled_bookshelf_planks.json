@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "vs_deco:block/cherry_chiseled_bookshelf_planks"
+  },
+  "render_type": "solid"
+}

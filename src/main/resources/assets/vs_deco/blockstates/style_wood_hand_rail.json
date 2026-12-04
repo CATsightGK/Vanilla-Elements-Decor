@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "facing=north,shape=straight": {
+      "model": "vs_deco:block/style_wood_hand_rail"
+    },
+    "facing=north,shape=north_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner"
+    },
+    "facing=north,shape=south_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 90
+    },
+    "facing=north,shape=south_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 180
+    },
+    "facing=north,shape=north_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 270
+    },
+    "facing=east,shape=straight": {
+      "model": "vs_deco:block/style_wood_hand_rail",
+      "y": 90
+    },
+    "facing=east,shape=north_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner"
+    },
+    "facing=east,shape=south_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 90
+    },
+    "facing=east,shape=south_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 180
+    },
+    "facing=east,shape=north_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 270
+    },
+    "facing=south,shape=straight": {
+      "model": "vs_deco:block/style_wood_hand_rail",
+      "y": 180
+    },
+    "facing=south,shape=north_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner"
+    },
+    "facing=south,shape=south_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 90
+    },
+    "facing=south,shape=south_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 180
+    },
+    "facing=south,shape=north_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 270
+    },
+    "facing=west,shape=straight": {
+      "model": "vs_deco:block/style_wood_hand_rail",
+      "y": 270
+    },
+    "facing=west,shape=north_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner"
+    },
+    "facing=west,shape=south_east": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 90
+    },
+    "facing=west,shape=south_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 180
+    },
+    "facing=west,shape=north_west": {
+      "model": "vs_deco:block/style_wood_hand_rail_corner",
+      "y": 270
+    }
+  }
+}

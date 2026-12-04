@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "vs_deco:block/slab_painted_brick_white"
+    },
+    "type=top": {
+      "model": "vs_deco:block/slab_painted_brick_white_top"
+    },
+    "type=double": {
+      "model": "vs_deco:block/slab_painted_brick_white_full"
+    }
+  }
+}

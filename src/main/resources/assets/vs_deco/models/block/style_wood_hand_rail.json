@@ -1,0 +1,9 @@
+{
+  "parent": "vs_deco:custom/handrail",
+  "textures": {
+    "all": "minecraft:block/beehive_end",
+    "particle": "minecraft:block/beehive_end",
+    "5": "vs_deco:block/handrail"
+  },
+  "render_type": "solid"
+}

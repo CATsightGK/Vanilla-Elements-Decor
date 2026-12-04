@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "vs_deco:block/painted_brick_white",
+    "bottom": "vs_deco:block/painted_brick_white",
+    "top": "vs_deco:block/painted_brick_white",
+    "side": "vs_deco:block/painted_brick_white"
+  },
+  "render_type": "solid"
+}

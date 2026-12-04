@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " a ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "vs_deco:style_wood_block"
+    }
+  },
+  "result": {
+    "item": "vs_deco:style_wood_hand_rail",
+    "count": 4
+  }
+}

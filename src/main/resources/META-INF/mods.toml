@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Not specified"
+
+[[mods]]
+modId="vs_deco"
+version="1.0.1"
+displayName="Vanilla Elements Decor"
+logoFile="mod_icon.png"
+displayURL="https://mcreator.net"
+credits="Thanks Minecraft style!"
+authors="C2h"
+description="Decorate with vanilla-inspired blocks, from painted bricks to patterned planks and connecting lectern railings. Use reusable blueprints in the Conversion Table to convert materials and reverse supported recipes. The Conversion Table uses textures from Create. Optional JEI integration shows conversion recipes."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.vs_deco]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.vs_deco]]
+    modId="jei"
+    mandatory=false
+    versionRange="[15.2.0.27,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

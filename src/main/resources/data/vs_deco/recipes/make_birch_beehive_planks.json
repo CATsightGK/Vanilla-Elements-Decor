@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "minecraft:birch_planks"
+  },
+  "result": "vs_deco:birch_beehive_planks"
+}

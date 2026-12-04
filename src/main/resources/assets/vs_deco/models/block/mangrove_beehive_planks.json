@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "vs_deco:block/mangrove_beehive_planks"
+  },
+  "render_type": "solid"
+}

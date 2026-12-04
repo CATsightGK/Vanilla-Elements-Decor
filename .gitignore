@@ -1,0 +1,13 @@
+/.gradle/
+/build/
+/run/
+/tmp/
+/output/
+/convert_bbmodel.py
+/runclient*.log
+/runclient*.pid
+/.idea/
+/.vscode/
+/.classpath
+/.project
+/.settings/
